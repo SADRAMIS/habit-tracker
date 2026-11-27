@@ -26,4 +26,7 @@ public class User {
 
     @Column(nullable = false)
     private String role = "ROLE_USER";
+
+    @Column(nullable = false)
+    private boolean isPro = false;
 }
