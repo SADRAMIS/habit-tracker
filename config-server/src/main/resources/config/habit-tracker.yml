@@ -84,3 +84,7 @@ app:
   jwt:
     secret: ${JWT_SECRET}
     expiration-ms: ${JWT_EXPIRATION_MS}
+
+telegram:
+  bot:
+    token: ${TELEGRAM_BOT_TOKEN:}
