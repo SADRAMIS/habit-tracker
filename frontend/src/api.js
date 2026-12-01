@@ -95,4 +95,5 @@ export const api = {
   deleteBook: (id) => request(`/books/${id}`, { method: 'DELETE' }),
   saveHealthLog: (data) => request('/health/log', { method: 'POST', body: JSON.stringify(data) }),
   getHealthDashboard: () => request('/health/dashboard'),
+  getStarsInvoice: () => request('/subscription/stars-invoice'),
 };
